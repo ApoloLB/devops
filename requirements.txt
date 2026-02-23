@@ -1,0 +1,4 @@
+flask
+instale a dependencia:
+
+pip install flask
